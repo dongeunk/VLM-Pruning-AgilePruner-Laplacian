@@ -1,0 +1,19 @@
+{
+  "checkpoint": "bczhou/tiny-llava-v1-hf",
+  "revision": "70f28eb22f0265a8a41858f6aebc1928cedd53eb",
+  "upstream_agilepruner_commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+  "visual_tokens": 576,
+  "budgets": [64, 128],
+  "crop_side": 336,
+  "patch_side": 14,
+  "vision_feature_layer": -2,
+  "dtype": "float16",
+  "attention_backend": "sdpa",
+  "seed": 42,
+  "max_new_tokens": {"POPE": 16, "GQA": 16, "TextVQA": 24},
+  "main_manifest_payload_sha256": "5e7a3da37c6966bdeef071c4cf0bd7c6d36b346a3b18dacc372de9f6711ee2eb",
+  "development_manifest_payload_sha256": "3ba1ac30f323ea03a285d95003d440040947dbf8c16c9ac0cd7c2e5b65905a2f",
+  "calibration": {"mu_E": 174.35060293024236, "mu_H": 4.836210733533953, "mu_L": 1733.936923038206},
+  "default": {"alpha": 0.01, "tau_max": 0.25},
+  "high": {"alpha": 0.04, "tau_max": 0.50}
+}

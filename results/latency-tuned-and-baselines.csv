@@ -1,0 +1,49 @@
+method,k,metric,n,mean,median,p95,maximum,source
+ERank-Mean,64,complexity_ms,60,7.840181668386019,7.885999992140569,8.142049994785339,8.269999991171062,previous independent session
+ERank-Mean,64,selector_ms,60,11.975753333535977,11.357150011463093,16.152250014420133,16.433599987067282,previous independent session
+ERank-Mean,64,pruning_ms,60,22.67184166800386,21.951150003587827,26.37751498114085,27.01270004035905,previous independent session
+ERank-Mean,64,prefill_ms,60,390.0728500366211,369.91839599609375,448.7548858642578,453.7449645996094,previous independent session
+ERank-Mean,64,e2e_ms,60,1350.8433049971547,1262.366650014883,1887.517900014063,2091.846399998758,previous independent session
+ERank-Mean,64,peak_allocated,60,2914913280.0,2914913280.0,2914913280.0,2914913280.0,previous independent session
+ERank-Mean,64,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,previous independent session
+ERank-Mean,64,generated_tokens,60,3.8,2.0,15.0,20.0,previous independent session
+ERank-Mean,128,complexity_ms,60,7.851804999033145,7.867899999837391,8.200645016040653,8.44959999085404,previous independent session
+ERank-Mean,128,selector_ms,60,27.226208331315622,27.782150005805306,30.43831999675604,38.34700002335012,previous independent session
+ERank-Mean,128,pruning_ms,60,37.93377999584967,38.345149980159476,41.32241502084071,49.483400012832135,previous independent session
+ERank-Mean,128,prefill_ms,60,694.9874572753906,665.7003784179688,781.85390625,789.9619750976562,previous independent session
+ERank-Mean,128,e2e_ms,60,1666.5125283320474,1581.758300002548,2018.9342299796406,2285.5966999777597,previous independent session
+ERank-Mean,128,peak_allocated,60,2914913280.0,2914913280.0,2914913280.0,2914913280.0,previous independent session
+ERank-Mean,128,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,previous independent session
+ERank-Mean,128,generated_tokens,60,3.6666666666666665,2.0,13.0,16.0,previous independent session
+Laplacian-Mean,64,complexity_ms,60,1.6231933332164772,1.691400000709109,1.9644350220914926,2.006399998208508,previous independent session
+Laplacian-Mean,64,selector_ms,60,10.502626662976885,10.49635000526905,14.12132998666493,14.85469998442568,previous independent session
+Laplacian-Mean,64,pruning_ms,60,14.996328326621247,14.95904999319464,18.664979987079278,19.422999990638345,previous independent session
+Laplacian-Mean,64,prefill_ms,60,389.962001546224,370.1758728027344,448.2349655151367,449.65338134765625,previous independent session
+Laplacian-Mean,64,e2e_ms,60,1354.0749050012284,1274.5786500017857,1914.9886600163884,2085.040999983903,previous independent session
+Laplacian-Mean,64,peak_allocated,60,2914913280.0,2914913280.0,2914913280.0,2914913280.0,previous independent session
+Laplacian-Mean,64,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,previous independent session
+Laplacian-Mean,64,generated_tokens,60,4.066666666666666,2.0,16.0,20.0,previous independent session
+Laplacian-Mean,128,complexity_ms,60,1.6300049988785759,1.6989499854389578,1.930970000103116,1.9672000198625028,previous independent session
+Laplacian-Mean,128,selector_ms,60,26.90438166706978,26.66299999691546,30.846315002418123,106.41010000836104,previous independent session
+Laplacian-Mean,128,pruning_ms,60,31.4097583318168,31.32095000182744,35.22513002244523,110.70639998069964,previous independent session
+Laplacian-Mean,128,prefill_ms,60,694.7583160400391,664.722900390625,780.6046447753906,789.7926635742188,previous independent session
+Laplacian-Mean,128,e2e_ms,60,1669.3648533318385,1572.2923499852186,2011.3969600002747,2403.91580000869,previous independent session
+Laplacian-Mean,128,peak_allocated,60,2914913280.0,2914913280.0,2914913280.0,2914913280.0,previous independent session
+Laplacian-Mean,128,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,previous independent session
+Laplacian-Mean,128,generated_tokens,60,3.9,2.0,13.0,19.0,previous independent session
+Laplacian-Tuned-Joint,64,complexity_ms,60,1.6838616647874005,1.7232000100193545,1.8887849917518906,1.9394999835640192,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,selector_ms,60,22.03942833536227,22.570200002519414,24.255994996929076,25.63010001904331,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,pruning_ms,60,26.5788066656872,27.12794997205492,28.997834987239912,30.229900003178045,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,prefill_ms,60,387.49773457845055,367.87347412109375,447.88501892089846,449.5661315917969,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,e2e_ms,60,1340.0711300011608,1266.3822500035167,1506.655835005222,2275.3771000134293,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,peak_allocated,60,2914686634.6666665,2914913280.0,2914913280.0,2914913280.0,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,64,generated_tokens,60,3.6,2.0,6.0,24.0,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,complexity_ms,60,1.7044849999365397,1.7212500097230077,1.9124000042211264,2.860799984773621,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,selector_ms,60,23.359171666864615,22.836249991087243,26.43180500308517,32.68370000296272,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,pruning_ms,60,27.97138333359423,27.322199995978735,31.104020007478535,41.80639996775426,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,prefill_ms,60,690.2250366210938,661.2530212402344,780.4720825195312,781.998291015625,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,e2e_ms,60,1653.3179550029065,1557.5995499966666,1844.8066150187512,2605.319199996302,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,peak_allocated,60,2914686634.6666665,2914913280.0,2914913280.0,2914913280.0,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,peak_reserved,60,2998927360.0,2998927360.0,2998927360.0,2998927360.0,aligned independent POPE session; new independent session
+Laplacian-Tuned-Joint,128,generated_tokens,60,3.7333333333333334,2.0,7.0,24.0,aligned independent POPE session; new independent session

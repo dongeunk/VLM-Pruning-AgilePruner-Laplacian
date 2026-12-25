@@ -1,0 +1,17 @@
+﻿k,reference,transition,images,questions,point,low,high,adjusted_low,adjusted_high,family_size,valid_draws
+64,ERank-Mean,FP_to_correct,79,474,22,13,31,9,37,16,10000
+64,ERank-Mean,FN_to_correct,79,474,0,0,0,0,0,16,10000
+64,ERank-Mean,correct_to_FP,79,474,4,1,8,0,11,16,10000
+64,ERank-Mean,correct_to_FN,79,474,4,1,8,0,10,16,10000
+64,Laplacian-Mean,FP_to_correct,79,474,21,12,30,8,36,16,10000
+64,Laplacian-Mean,FN_to_correct,79,474,0,0,0,0,0,16,10000
+64,Laplacian-Mean,correct_to_FP,79,474,3,0,7,0,9,16,10000
+64,Laplacian-Mean,correct_to_FN,79,474,4,1,8,0,10,16,10000
+128,ERank-Mean,FP_to_correct,79,474,24,15,34,10,40,16,10000
+128,ERank-Mean,FN_to_correct,79,474,0,0,0,0,0,16,10000
+128,ERank-Mean,correct_to_FP,79,474,6,2,11,0,14,16,10000
+128,ERank-Mean,correct_to_FN,79,474,2,0,5,0,8,16,10000
+128,Laplacian-Mean,FP_to_correct,79,474,30,20,41,16,46,16,10000
+128,Laplacian-Mean,FN_to_correct,79,474,0,0,0,0,0,16,10000
+128,Laplacian-Mean,correct_to_FP,79,474,4,0,9,0,13,16,10000
+128,Laplacian-Mean,correct_to_FN,79,474,2,0,5,0,8,16,10000
